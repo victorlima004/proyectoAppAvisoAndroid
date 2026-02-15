@@ -1,0 +1,45 @@
+# Compilación y binarios
+*.iml
+*.apk
+*.aar
+*.ap_
+*.dex
+*.class
+bin/
+build/
+out/
+
+# Archivos específicos de Android Studio / IntelliJ
+.idea/libraries
+.idea/modules.xml
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/assetWizardSettings.xml
+.idea/dictionaries
+.idea/shelf
+.idea/caches
+.idea/navEditor.xml
+captures/
+.externalNativeBuild
+.cxx
+local.properties
+
+# Gradle
+.gradle/
+build/
+gradle-app.setting
+!gradle-wrapper.jar
+
+# Log y temporales
+*.log
+.DS_Store
+
+# Archivos de firma (¡MUY IMPORTANTE NO SUBIR ESTO!)
+*.jks
+*.keystore
+*.pk8
+*.p12
+google-services.json
+
+# Configuración del emulador
+*.hprof
